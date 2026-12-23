@@ -188,7 +188,8 @@
 
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
-    if (searchOverlay && searchOverlay.classList.contains('is-open')) closeSearch();
+    if (lightbox && lightbox.classList.contains('is-open')) closeLightbox();
+    else if (searchOverlay && searchOverlay.classList.contains('is-open')) closeSearch();
     else if (modal.classList.contains('is-open')) closeModal();
     else closePanel();
   });
@@ -213,7 +214,7 @@
     });
   }
 
-  // ── Image lightbox (opened from inside the modal) ─────────
+  // ── Image lightbox (opened from the modal or a post's own page) ──
 
   var lightbox = document.querySelector('.img-lightbox');
   if (!lightbox) return;
@@ -301,8 +302,8 @@
     lastTap = now;
   });
 
-  modal.addEventListener('click', function (e) {
-    var figure = e.target.closest('.post-img');
+  document.addEventListener('click', function (e) {
+    var figure = e.target.closest('.post-modal .post-img, .post-page .post-img');
     if (figure) openLightbox(figure);
   });
 
@@ -370,15 +371,22 @@
     el.addEventListener('click', function (e) { e.preventDefault(); openSearch(); });
   });
 
-  // Filter as user types
+  // Lowercase, and treat curly and straight quotes as the same character
+  function searchable(str) {
+    return (str || '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"');
+  }
+
+  // Filter as user types — matches title, excerpt and full post text
   if (searchOvInput) {
     searchOvInput.addEventListener('input', function () {
-      var q = searchOvInput.value.toLowerCase().trim();
+      var q = searchable(searchOvInput.value).trim();
       var visible = 0;
       searchResults.forEach(function (r) {
-        var title   = (r.getAttribute('data-title')   || '').toLowerCase();
-        var excerpt = (r.getAttribute('data-excerpt') || '').toLowerCase();
-        var match = !q || title.includes(q) || excerpt.includes(q);
+        var title   = searchable(r.getAttribute('data-title'));
+        var excerpt = searchable(r.getAttribute('data-excerpt'));
+        var body    = r.querySelector('.post__body-inner');
+        var text    = body ? searchable(body.textContent) : '';
+        var match = !q || title.includes(q) || excerpt.includes(q) || text.includes(q);
         r.style.display = match ? '' : 'none';
         if (match) visible++;
       });

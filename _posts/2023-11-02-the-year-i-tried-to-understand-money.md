@@ -9,6 +9,8 @@ excerpt: "I spent most of my twenties being confused about money in a way I was 
   <img src="https://picsum.photos/seed/books1/600/420" alt="A stack of books on a wooden desk">
 </figure>
 
+I spent most of my twenties being confused about money in a way I was too embarrassed to admit. It wasn't that I was reckless — I paid my bills, avoided debt, saved a little each month. It was that I had no idea what any of it actually meant or what I was supposed to be doing with it.
+
 The confusion, I've since learned, is almost universal and almost entirely manufactured. Personal finance is not complicated. The mathematics involved are sixth-grade arithmetic. What makes it seem complicated is a combination of jargon designed to make ordinary people feel like they need experts, an industry with strong financial incentives to keep things opaque, and a cultural taboo around talking about money that ensures nobody ever learns from anyone else's experience. We are, as a society, systematically kept confused about the thing that shapes more of our daily choices than almost anything else.
 
 My education began, as many educations do, with a crisis. Not a dramatic one — not bankruptcy or debt collectors — just the quiet crisis of looking at my accounts at thirty-one and realizing I didn't know why they were the way they were, and more troublingly, didn't know what I'd have to change to make them different. I had been a passenger in my own financial life, vaguely aware that the vehicle was moving but with no understanding of where it was going.

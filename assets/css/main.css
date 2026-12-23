@@ -39,7 +39,7 @@
     body.dark-mode {
       --color-bg:           #111;
       --color-text:         #e0e0e0;
-      --color-muted:        #666;
+      --color-muted:        #999;
       --color-line:         #2a2a2a;
       --color-dot:          #e0e0e0;
       --color-card-bg:      #1a1a1a;
@@ -48,6 +48,10 @@
     }
 
     body.dark-mode .post-modal__body p { color: #ccc; }
+
+    body.dark-mode .post__excerpt,
+    body.dark-mode .about__bio,
+    body.dark-mode .about__contact-list li { color: #bbb; }
 
     body.dark-mode .img-lightbox__image-panel { background: #222; }
 
@@ -418,7 +422,6 @@
     .post-modal__body p {
       font-size: 1rem;
       line-height: 1.8;
-      text-align: justify;
       color: #333;
       margin-bottom: 1.25rem;
     }
@@ -626,7 +629,6 @@
       font-size: 0.95rem;
       color: #444;
       line-height: 1.75;
-      text-align: justify;
     }
 
     .about__bio p + p {
@@ -732,8 +734,7 @@
     /* ── Responsive: single column ───────────────────────── */
     @media (max-width: 640px) {
       .timeline::before {
-        left: 18px;
-        transform: none;
+        left: calc(1.5rem + 18px); /* timeline padding + dot position */
       }
 
       .post,

@@ -9,6 +9,8 @@ excerpt: "My grandfather could look at a river and tell you where the fish were,
   <img src="https://picsum.photos/seed/river1/600/420" alt="A river at dawn with light filtering through trees">
 </figure>
 
+My grandfather could look at a river and tell you where the fish were, which rocks were safe to step on, and whether the water had risen in the last two days. I spent a week trying to learn what he knew, and I'm not sure I got more than a paragraph of it.
+
 He didn't call it a skill. He called it paying attention, which is something people say when they've done something so long that the skill has dissolved into instinct. The difference between a good teacher and a great one is whether they can reassemble the instinct back into steps, and my grandfather was a great man but not, it turned out, a great teacher. What he gave me instead was better: an example of what sustained attention to one thing looks like over a lifetime.
 
 The river he took me to was the same one he'd been fishing since he was eleven. That's more than sixty years of a relationship with a single body of water. He knew where the channels shifted after the flood of '89. He knew the particular eddy behind the third boulder that always held trout in April but never in June. He knew the smell of the water before a storm, which he described as "sharper," though he couldn't say more than that, and I believed him entirely.
